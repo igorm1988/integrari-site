@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrare Odontologia – Implantes, Facetas e Sorrisos em Pombal</title>
+  <meta name="description" content="Clínica odontológica em Pombal especializada em implantes, facetas e reabilitação oral. Atendimento humanizado e tecnologia moderna. Agende sua consulta.">
+  
+  <!-- Fonte (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1b4965;
+      --primary-light: #4f86a8;
+      --accent: #f4b41a;
+      --bg: #f7f9fc;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --white: #ffffff;
+      --shadow-soft: 0 18px 40px rgba(15, 23, 42, 0.12);
+      --radius-lg: 18px;
+      --radius-full: 999px;
+      --max-width: 1120px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout base */
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 249, 252, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 20% 0%, #fef9c3, #f97316);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 1.1rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .logo-text-main {
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    .logo-text-sub {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 1.4rem;
+      border-radius: var(--radius-full);
+      border: none;
+      font-weight: 500;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: var(--white);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 3.5rem 0 3rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2.8rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.9rem;
+      border-radius: var(--radius-full);
+      background: rgba(37, 99, 235, 0.06);
+      color: #1d4ed8;
+      font-size: 0.78rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .hero-tag-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 3vw, 2.8rem);
+      line-height: 1.1;
+      margin-bottom: 0.9rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span {
+      color: var(--primary);
+    }
+
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 480px;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-note strong {
+      color: var(--primary);
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at 0% 0%, #eff6ff, #ffffff);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.4rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-full);
+      background: rgba(15, 23, 42, 0.76);
+      color: #e5e7eb;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-card-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero-card-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-card-text {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .hero-card-list {
+      list-style: none;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .hero-card-icon {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(21, 128, 61, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+    }
+
+    /* Seções genéricas */
+
+    section {
+      padding: 3.2rem 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.3rem;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.92rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* Serviços */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.6rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 1.3rem 1.2rem 1.4rem;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .service-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.18rem 0.7rem;
+      border-radius: var(--radius-full);
+      background: rgba(37, 99, 235, 0.06);
+      font-size: 0.7rem;
+      color: #1d4ed8;
+      margin-bottom: 0.45rem;
+    }
+
+    .service-title {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .service-text {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .service-meta {
+      font-size: 0.78rem;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    /* Sobre */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr));
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-top: 0.4rem;
+    }
+
+    .about-item {
+      background: var(--white);
+      border-radius: 1rem;
+      padding: 0.9rem 1rem;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      font-size: 0.82rem;
+    }
+
+    .about-item strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 0.25rem;
+      color: var(--primary);
+    }
+
+    .about-card {
+      background: linear-gradient(135deg, #0f172a, #1f2937);
+      border-radius: var(--radius-lg);
+      padding: 1.3rem 1.3rem 1.4rem;
+      color: #e5e7eb;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .about-card-tag {
+      font-size: 0.7rem;
+      color: #9ca3af;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .about-card-main {
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .about-card-doc {
+      font-size: 0.85rem;
+      color: #9ca3af;
+    }
+
+    /* Depoimentos */
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.3rem;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.1rem 1.1rem 1rem;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .testimonial-name {
+      margin-top: 0.7rem;
+      font-weight: 500;
+      color: var(--text);
+      font-size: 0.85rem;
+    }
+
+    .testimonial-tag {
+      font-size: 0.75rem;
+      color: var(--primary);
+    }
+
+    /* Contato */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2.2rem;
+      align-items: center;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.4rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .contact-heading {
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .contact-info-list {
+      list-style: none;
+      font-size: 0.85rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .contact-info-list li {
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-info-label {
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .contact-map {
+      background: #e5e7eb;
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+    }
+
+    /* Rodapé */
+
+    footer {
+      padding: 1.4rem 0 2rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .footer-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* Responsivo */
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero {
+        padding-top: 2.5rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+
+      .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .testimonials-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-grid {
+        gap: 2rem;
+      }
+
+      .hero-title {
+        font-size: 1.9rem;
+      }
+
+      .hero-card {
+        padding: 1.2rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navegação -->
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <div class="logo">
+          <div class="logo-mark">In</div>
+          <div>
+            <div class="logo-text-main">Integrare Odontologia</div>
+            <div class="logo-text-sub">Pombal • Implantes & Facetas</div>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Tratamentos</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+          <a href="https://wa.me/5583996523688?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.%20Podem%20me%20informar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener" class="btn btn-primary">
+            Agendar pelo WhatsApp
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-tag">
+              <span class="hero-tag-dot"></span>
+              Implantes, facetas e reabilitação em Pombal-PB
+            </div>
+            <h1 class="hero-title">
+              Sorrisos mais <span>seguros, naturais</span> e confiantes.
+            </h1>
+            <p class="hero-subtitle">
+              Na Integrare, unimos experiência clínica, tecnologia e cuidado humano
+              para devolver função, estética e tranquilidade ao seu sorriso.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/5583996523688?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.%20Podem%20me%20informar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">
+                Agendar consulta pelo WhatsApp
+              </a>
+              <a class="btn btn-outline" href="#servicos">
+                Ver tratamentos
+              </a>
+            </div>
+
+            <p class="hero-note">
+              <strong>Primeira avaliação completa</strong> com foco em planejamento personalizado e segurança em cada etapa.
+            </p>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card-badge">
+              <span class="hero-card-badge-dot"></span>
+              Agende em poucos cliques
+            </div>
+            <h2 class="hero-card-title">Odontologia focada em pessoas, não apenas em dentes.</h2>
+            <p class="hero-card-text">
+              Cada sorriso tem uma história. Nosso papel é ouvir com atenção, planejar com calma e executar com excelência.
+            </p>
+            <ul class="hero-card-list">
+              <li>
+                <span class="hero-card-icon">✓</span>
+                Planejamento digital para facetas e implantes.
+              </li>
+              <li>
+                <span class="hero-card-icon">✓</span>
+                Atendimento acolhedor e ambiente confortável.
+              </li>
+              <li>
+                <span class="hero-card-icon">✓</span>
+                Foco em resultados naturais e funcionais.
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sobre a Integrare</h2>
+          <p class="section-subtitle">
+            Uma clínica pensada para quem valoriza cuidado, resultado e uma experiência tranquila em cada consulta.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-text">
+              A Integrare Odontologia nasceu com o propósito de unir conhecimento técnico, tecnologias atuais e um atendimento próximo e humano.
+              Atuamos com foco em <strong>implantes, facetas e reabilitação oral</strong>, sem esquecer do básico bem feito: saúde, conforto e confiança.
+            </p>
+            <p class="about-text">
+              Nosso objetivo é planejar junto com você, explicar cada etapa com clareza e oferecer alternativas seguras para o seu caso,
+              sempre respeitando seus limites, sua rotina e seus objetivos.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-item">
+                <strong>Planejamento individualizado</strong>
+                Avaliação detalhada, exames quando necessário e um plano de tratamento feito sob medida para você.
+              </div>
+              <div class="about-item">
+                <strong>Experiência e atualização</strong>
+                Profissional em constante aperfeiçoamento na área de implantes e prótese, aliado a parceiros de laboratório de confiança.
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-card">
+            <div class="about-card-tag">Profissional responsável</div>
+            <div class="about-card-main">
+              Cirurgião-dentista com formação em ortodontia, prótese e especialização em implantes, com foco em
+              <strong>reabilitação estética e funcional</strong>.
+            </div>
+            <div class="about-card-doc">
+              CRO-PB 4914<br/>
+              Atuação em Pombal-PB e região.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tratamentos</h2>
+          <p class="section-subtitle">
+            Cuidamos do seu sorriso de forma completa, com foco em estética, função e saúde a longo prazo.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-pill">Implantes dentários</div>
+            <h3 class="service-title">Implantes e coroas sobre implantes</h3>
+            <p class="service-text">
+              Substituição de dentes ausentes com implantes planejados para devolver mastigação, segurança e estética,
+              respeitando o perfil ósseo e gengival de cada paciente.
+            </p>
+            <div class="service-meta">
+              Carga imediata, enxertos e soluções personalizadas.
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-pill">Estética do sorriso</div>
+            <h3 class="service-title">Facetas e lentes de contato</h3>
+            <p class="service-text">
+              Harmonização do sorriso com facetas em resina ou cerâmica, corrigindo forma, cor, espaços e alinhamento leve
+              com aspecto natural e discreto.
+            </p>
+            <div class="service-meta">
+              Planejamento prévio, mockup e fotos de acompanhamento.
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-pill">Ortodontia</div>
+            <h3 class="service-title">Aparelhos e alinhamento</h3>
+            <p class="service-text">
+              Correção da posição dos dentes e da mordida, muitas vezes como etapa importante antes de facetas ou próteses,
+              para preservar estrutura dental e estabilidade.
+            </p>
+            <div class="service-meta">
+              Foco em função, estética e previsibilidade.
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-pill">Prótese</div>
+            <h3 class="service-title">Coroas, pontes e próteses</h3>
+            <p class="service-text">
+              Reabilitação com coroas unitárias, próteses fixas e removíveis, sempre buscando conforto, mastigação eficiente
+              e integração com o restante da boca.
+            </p>
+            <div class="service-meta">
+              Trabalhamos com materiais modernos e laboratórios selecionados.
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-pill">Saúde</div>
+            <h3 class="service-title">Prevenção e cuidados gerais</h3>
+            <p class="service-text">
+              Limpezas, orientações de higiene, tratamentos de cáries e controle de gengivite para manter a base saudável
+              e evitar problemas futuros.
+            </p>
+            <div class="service-meta">
+              A base de qualquer sorriso bonito é a saúde em dia.
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-pill">Planejamento</div>
+            <h3 class="service-title">Avaliação completa</h3>
+            <p class="service-text">
+              Consulta de avaliação com análise clínica, conversa detalhada sobre suas queixas, expectativas e possibilidades
+              de tratamento, com transparência e clareza.
+            </p>
+            <div class="service-meta">
+              Comece pela avaliação e tire todas as suas dúvidas.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">O que os pacientes dizem</h2>
+          <p class="section-subtitle">
+            Depoimentos reais que mostram o cuidado com cada caso. (Aqui você pode depois substituir pelo conteúdo dos seus pacientes.)
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            “Fui muito bem atendida, tudo explicado com calma. Saí da consulta confiante e hoje tenho um sorriso que me dá orgulho.”
+            <div class="testimonial-name">Paciente A.</div>
+            <div class="testimonial-tag">Facetas</div>
+          </article>
+
+          <article class="testimonial-card">
+            “Coloquei implantes e voltei a mastigar sem medo. O atendimento antes, durante e depois do procedimento foi impecável.”
+            <div class="testimonial-name">Paciente B.</div>
+            <div class="testimonial-tag">Implantes</div>
+          </article>
+
+          <article class="testimonial-card">
+            “Equipe atenciosa, consultório organizado e um cuidado especial em cada detalhe. Indico de olhos fechados.”
+            <div class="testimonial-name">Paciente C.</div>
+            <div class="testimonial-tag">Avaliação e manutenção</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contato & Localização</h2>
+          <p class="section-subtitle">
+            Dê o próximo passo para cuidar do seu sorriso. Envie uma mensagem, tire suas dúvidas e agende sua avaliação.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-card">
+              <div class="contact-label">Agendamentos</div>
+              <h3 class="contact-heading">Agende sua consulta pelo WhatsApp</h3>
+              <p class="contact-text">
+                Nossa equipe vai receber sua mensagem, ajudar com as principais dúvidas e indicar os melhores horários
+                de acordo com a sua rotina.
+              </p>
+
+              <ul class="contact-info-list">
+                <li>
+                  <span class="contact-info-label">WhatsApp: </span>
+                  <a href="https://wa.me/5583996523688?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.%20Podem%20me%20informar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">
+                    (83) 9 9652-3688
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-info-label">Endereço: </span>
+                  Rua Antônio Fernandes de Almeida, nº 173 — Bairro Nova Vida, Pombal-PB
+                </li>
+                <li>
+                  <span class="contact-info-label">Horário de atendimento: </span>
+                  Segunda a sexta: 08:00 às 12:00 e 14:00 às 18:00<br/>
+                  Sábado: 08:00 às 12:00
+                </li>
+              </ul>
+
+              <a class="btn btn-primary" href="https://wa.me/5583996523688?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.%20Podem%20me%20informar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">
+                Falar com a clínica pelo WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <div class="contact-map">
+              <strong>Mapa da clínica</strong><br/><br/>
+              Aqui você pode inserir o mapa do Google Maps com o endereço exato da Integrare.<br/><br/>
+              • Acesse o Google Maps<br/>
+              • Busque pelo endereço da clínica<br/>
+              • Clique em “Compartilhar” &gt; “Incorporar um mapa”<br/>
+              • Copie o código &lt;iframe&gt; e substitua este bloco.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div>© <span id="ano-atual"></span> Integrare Odontologia – Pombal-PB. Todos os direitos reservados.</div>
+        <div>Site informativo. As orientações não substituem consulta presencial.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Atualiza o ano automaticamente no rodapé
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
